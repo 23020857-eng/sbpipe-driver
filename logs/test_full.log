@@ -1,0 +1,20 @@
+[PASS] TC01 - Tao thiet bi tu dong
+[PASS] TC02 - Hai thiet bi doc lap
+[PASS] TC03 - Stream lseek ESPIPE
+[PASS] TC04 - Read FIFO qua cuoi buffer
+[PASS] TC05 - Read rong con writer thi ngu
+[PASS] TC06 - EOF khi het writer
+[PASS] TC07 - Write luu nhieu nhat co the
+[PASS] TC08 - Write day thi ngu
+[PASS] TC09 - Ghi <= 64 byte nguyen khoi
+[PASS] TC10 - O_NONBLOCK EAGAIN
+[PASS] TC11 - Tin hieu khi read dang ngu
+[PASS] TC12 - Tin hieu khi write dang ngu
+[PASS] TC13 - Read con tro sai EFAULT
+[PASS] TC14 - Write con tro sai EFAULT
+[PASS] TC15 - poll() su kien doc ghi
+[PASS] TC16 - rmmod bi tu choi khi mo, thanh cong sau khi dong
+STRESS writers=4 readers=4 time=60.8s produced=1200000 consumed=1200000 missing=0 dup=0 bad=0
+[PASS] TC17 - Stress 4W + 4R 60s
+[PASS] TC19 - Khong ngu khi giu lock
+[PASS] TC20 - dmesg sach
